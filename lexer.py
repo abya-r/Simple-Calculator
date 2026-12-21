@@ -1,4 +1,4 @@
-def tokenize(text):
+def tokenise(text):
     for symbol in "+-*/()":
         text = text.replace(symbol, f" {symbol} ") # adding spaces in order to use eval()
     tokens = []
